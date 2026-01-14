@@ -1,0 +1,87 @@
+[
+  {
+    "id": 1017,
+    "username": "queenier",
+    "firstName": "Queenie",
+    "lastName": "Rodriguez",
+    "email": "queenie.rodriguez@example.com",
+    "isActive": true,
+    "address": {
+      "city": "Dublin",
+      "street": "555 Walnut Dr"
+    },
+    "skills": [
+      "C++",
+      "Unreal Engine",
+      "GameDev"
+    ]
+  },
+  {
+    "id": 1018,
+    "username": "ryanm",
+    "firstName": "Ryan",
+    "lastName": "Martinez",
+    "email": "ryan.martinez@example.com",
+    "isActive": true,
+    "address": {
+      "city": "Vienna",
+      "street": "666 Cherry Ln"
+    },
+    "skills": [
+      "Go",
+      "gRPC",
+      "Prometheus"
+    ]
+  },
+  {
+    "id": 1019,
+    "username": "sophiat",
+    "firstName": "Sophia",
+    "lastName": "Thomas",
+    "email": "sophia.thomas@example.com",
+    "isActive": true,
+    "address": {
+      "city": "Zurich",
+      "street": "777 Poplar Ct"
+    },
+    "skills": [
+      "Rust",
+      "WebAssembly",
+      "Actix"
+    ]
+  },
+  {
+    "id": 1020,
+    "username": "tomh",
+    "firstName": "Tom",
+    "lastName": "Hernandez",
+    "email": "tom.hernandez@example.com",
+    "isActive": false,
+    "address": {
+      "city": "Brussels",
+      "street": "888 Sycamore Pl"
+    },
+    "skills": [
+      "Scala",
+      "Akka",
+      "Spark"
+    ]
+  },
+  {
+    "id": 1021,
+    "username": "ursulav",
+    "firstName": "Ursula",
+    "lastName": "Volk",
+    "email": "ursula.volk@example.com",
+    "isActive": true,
+    "address": {
+      "city": "Munich",
+      "street": "999 Juniper Ave"
+    },
+    "skills": [
+      "Python",
+      "Pandas",
+      "NumPy"
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+id,product_name,supplier_name,supplier_phone,tags
+2017,"Блендер ""PowerMix""",KitchenWorld,0800500202,kitchen|appliances|blender
+2018,Столик для ноутбука,OfficeBest,0501234567,furniture|office|accessory
+2019,"Портативна колонка ""Beat""",AudioPhile,0443004050,electronics|audio|portable
+2020,Смарт-ваги,TechCore,0800500101,electronics|health|smart_home
+2021,Геймпад Pro,GadgetCo,0934567890,electronics|gaming|accessory
+2022,Дорожня валіза,GearUp,0677654321,travel|accessory
+2023,Настільна лампа LED,OfficeBest,0501234567,office|lighting|smart_home
+2024,Мікрохвильова піч,KitchenWorld,0800500202,kitchen|appliances
+2025,Wi-Fi Роутер AX3000,AlphaDigital,0442003040,electronics|network
+2026,"Навушники (дротові)",AudioPhile,0443004050,electronics|audio
+2027,Смартфон Lite 20,TechCore,0800500101,electronics|smartphone|budget
+2028,Килимок для миші XL,GadgetCo,0934567890,accessory|gaming
+2029,Спортивна сумка,GearUp,0677654321,sport|accessory
+2030,"Мультиварка ""Chef""",KitchenWorld,0800500202,kitchen|appliances
+2031,Зволожувач повітря,TechCore,0800500101,appliances|health|smart_home
+2032,Ергономічна миша,OfficeBest,0501234567,electronics|accessory|office
+2033,Павербанк 20000mAh,AlphaDigital,0442003040,electronics|accessory|mobile
+2034,Набір посуду,KitchenWorld,0800500202,kitchen|cookware
+2035,"Ігрове крісло ""Racer""",GadgetCo,0934567890,furniture|gaming|office
+2036,"Сонячні окуляри ""Aviator""",GearUp,0677654321,fashion|accessory
